@@ -28,3 +28,7 @@ This means that the addon you're using has implemented its own method for displa
 h2. Finish effects (ex, pulse/shine) aren't showing up for me.
 
 Odds are, the cooldown you want to see an effect for is below the minimum effect duration setting.  To fix this, adjust the *Minimum duration to display finish effect* setting.
+
+h2. OmniCC is too bloated for me!
+
+If your concerned about memory usage (and for the most part you shouldn't be) then try "tullaCooldownCount":http://www.wowinterface.com/downloads/info17602-tullaCooldownCount.html
