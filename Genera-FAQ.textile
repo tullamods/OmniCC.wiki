@@ -1,0 +1,26 @@
+h1. General
+
+OmniCC is an addon that adds text to items/spells/abilities that are on cooldown to indicate when they'll be ready for use. OmniCC should be compatible with any addon that uses a cooldown model.
+
+A configuration GUI is included, and can be shown via /omnicc or /occ.
+
+
+h1. FAQ
+
+h2. OmniCC is displaying text on _Addon_ and I don't want it to.  How do I make OmniCC not show up?
+
+* OmniCC has several different settings that control whether or not text shows up on a given bar or not.  The first setting is *Minimum duration to display text*.  This is the duration, in seconds, that a cooldown must be for OmniCC to display text or not.  
+
+* The second setting is *Minimum font size to display text*.  This setting controls how big an object must be for OmniCC to display text or not.  The larger the value, the bigger an object must be.  The setting is normalized at 100 meaning "about the size of an action button in the stock interface"
+
+* The third setting is the blacklist.  By adding text to the blacklist, you can prevent OmniCC from showing up on frames named like the text you've input.  You can use the *FrameStack* tool to help you figure out the names of frames.
+
+* The fourth setting is an internal one.  By setting noCooldownCount = true on a CooldownModel, then OmniCC will not display text.  If the addon you're running uses its own method for displaying text on objects with cooldown, then I encourage you to bug the other to implement the noCooldownCount flag.
+
+h2. OmniCC isn't displaying text on _Addon_ and I want it to.  How do I make OmniCC show up?
+
+See above, but in reverse :)
+
+h2. OmniCC is still showing up after I've adjusted the settings you've mentioned!
+
+This means that the addon you're using has implemented its own method for displaying cooldown text.  Refer to the usage guide of the addon to determine how to turn it off.
