@@ -24,3 +24,7 @@ See above, but in reverse :)
 h2. OmniCC is still showing up after I've adjusted the settings you've mentioned!
 
 This means that the addon you're using has implemented its own method for displaying cooldown text.  Refer to the usage guide of the addon to determine how to turn it off.
+
+h2. Finish effects (ex, pulse/shine) aren't showing up for me.
+
+Odds are, the cooldown you want to see an effect for is below the minimum effect duration setting.  To fix this, adjust the *Minimum duration to display finish effect* setting.
