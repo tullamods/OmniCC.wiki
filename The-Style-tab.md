@@ -1,6 +1,7 @@
 ![Style Tab](http://tullamods.googlecode.com/svn/images/omnicc/text_style_panel.png)
 
 The text style tab is your main way to control how OmniCC looks. In it, you can adjust the following:
+
 * Text font
 * Text size
 * Text color, scale, and opacity (depending of duration)
