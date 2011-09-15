@@ -35,7 +35,7 @@ The minimum size slider is used to control how big something must be for OmniCC 
 The minimum size slider values translate to how big something is, relative to the size of an action button: 100 is the same size as an action button, 150 would be 1.5 times the size of one, 50 would be half the size. Here are some other points of interest:
 
 * 80 - The size of a pet or class button
-* 50 - The size of a buff on the Blizzard target frame
+* 50 - The size of a buff on the target frame
 
 ## What about that Enable Cooldown Text option?
 That option completely turns on or off cooldown text.
