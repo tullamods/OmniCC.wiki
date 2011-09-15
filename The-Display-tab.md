@@ -16,3 +16,15 @@ The display tab controls text formatting and filtering. It includes the followin
 > ![Pulse](http://tullamods.googlecode.com/svn/images/omnicc/pulse.jpg) (The pulse effect)
 
 > ![Shine](http://tullamods.googlecode.com/svn/images/omnicc/shine.jpg) (The shine effect)
+
+Theoretically, more effects can be written as plugins for OmniCC. Whether anyone will do that or not remains to be seen.
+
+* **Minimum duration to display a finish effect** - This controls how long a cooldown must be (in seconds) in order for a finish effect to be displayed.
+
+* **Minimum duration to display text as MM:SS** - This controls at what duration a cooldown will begin to show text in a minutes:seconds format, if ever.
+
+> ![MM:SS](http://tullamods.googlecode.com/svn/images/omnicc/mmss_display.jpg) (Cooldown text in MM:SS format)
+
+* **Minimum duration to display tenths of seconds** - This controls at what duration a cooldown will begin to include tenths of seconds, if ever
+
+> ![Tenths Display](http://tullamods.googlecode.com/svn/images/omnicc/tenths_display.jpg) (Cooldown text showing tenths of seconds)
