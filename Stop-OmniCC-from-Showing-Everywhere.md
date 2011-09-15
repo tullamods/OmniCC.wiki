@@ -5,7 +5,7 @@ Yes, its available at _Game Menu > Interface > Addons > OmniCC_. You can also ty
 
 > ![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/omnicc_gui.png) (The OmniCC configuration menu)
 
-### Can you control what stuff OmniCC shows up on using this?
+### So, can I control what stuff OmniCC shows up on using this?
 Yes, via the **Minimum size to display text** slider, or the **Enable cooldown text** checkbox.
 
 ### What does the Minimum Size slider do?
