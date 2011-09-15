@@ -1,2 +1,3 @@
-* [[What is OmniCC?]]
-* [[What are Groups?]]
+* **[[What is OmniCC?]]**
+* **[[Stop OmniCC from Showing Everywhere]]**
+* **[[What are Groups?]]**
