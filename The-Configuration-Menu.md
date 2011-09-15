@@ -1,3 +1,5 @@
+The configuration menu is available at Game Menu > Interface > Addons > OmniCC. Alternatively, you can also type /omnicc to bring it up.
+
 ##The Display Tab
 ![Display Tab](http://tullamods.googlecode.com/svn/images/omnicc/display_panel.png)
 
