@@ -1,7 +1,7 @@
 We provide several methods or preventing OmniCC from showing text everywhere. Two can be altered by the built in **configuration menu**, and one is something that addon authors can do.
 
 ### Wait, there's a configuration menu?
-Yes, its available at _Game Menu > Interface > Addons > OmniCC_. You can also type _/omnicc_ to bring it up. For more information, we have [a page](https://github.com/tullamods/OmniCC/wiki/The-Configuration-Menu) solely dedicated to it.
+Yes, its available at _Game Menu > Interface > Addons > OmniCC_. You can also type _/omnicc_ in the chat to bring it up. For more information, we have [a page](https://github.com/tullamods/OmniCC/wiki/The-Configuration-Menu) solely dedicated to it.
 
 > ![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/omnicc_gui.png) (The OmniCC configuration menu)
 
