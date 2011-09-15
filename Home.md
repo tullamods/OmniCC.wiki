@@ -1,4 +1,4 @@
-- **[[What is OmniCC?]]**
-- **[[The Configuration Menu]]**
-- **[[Stop OmniCC from Showing Everywhere]]**
-- **[[What are Groups?]]**
+1. **[[What is OmniCC?]]**
+1. **[[The Configuration Menu]]**
+1. **[[Stop OmniCC from Showing Everywhere]]**
+1. **[[What are Groups?]]**
