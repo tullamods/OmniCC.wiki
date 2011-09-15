@@ -35,7 +35,7 @@ The easiest way is via the _/framestack_ command. Type it, hover over a button, 
 > ![Framestack](http://tullamods.googlecode.com/svn/images/omnicc/framestack.png) (Framestack showing the name of a player frame buff)
 
 ### What is that _table: stuff_ in the framestack screenshot?
-That's a nameless frame. Not all frames have names, and OmniCC's group filtering works only on frames with names. Nameless frames will pull in their cooldown settings from the Default group.
+That's a nameless frame. Not all frames have names, and OmniCC's group filtering works only on frames with names. Nameless frames will pull in their cooldown settings from the **Default** group.
 
 ### This sounds too complicated for me
 **It is**. Hence why groups are an advanced feature. We are hoping that users help other users here.
