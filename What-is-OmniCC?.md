@@ -16,3 +16,6 @@ OmniCC works on anything that's visible and has a cooldown model.
 > ![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/cooldown_model.png) (A cooldown model)
 
 By default, OmniCC automatically adjusts its text size based on the size of the object it is displaying text for.
+
+### But I don't want OmniCC to show everywhere.
+If that is your case, then you should read [this page](https://github.com/tullamods/OmniCC/wiki/Stop-OmniCC-from-Showing-Everywhere).
