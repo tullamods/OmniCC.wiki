@@ -63,7 +63,7 @@ Once you're done, your new group will be selected by the groups drop down.
 ## I've created a group, now how do I assign cooldowns to it?
 To do that, you need to use the rules editor. To use the rules editor, open up the OmniCC GUI again, and select the Rules tab:
 
-> [http://tullamods.googlecode.com/svn/images/omnicc/rules_panel.png](Rules Panel)
+> [!Rules Panel](http://tullamods.googlecode.com/svn/images/omnicc/rules_panel.png)
 
 ## The rules tab is greyed out and I cannot click on it
 That means you're trying to adjust settings for the Default group. The default group has no rules: Its members are any cooldowns that do not belong to any group.
