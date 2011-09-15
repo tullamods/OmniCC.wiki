@@ -1,0 +1,1 @@
+The rules tab is part of an advanced feature, best described [here](https://github.com/tullamods/OmniCC/wiki/What-are-Groups%3F).
