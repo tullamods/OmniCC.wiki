@@ -53,12 +53,12 @@ Next, you simply want to type in the name of a rule, and press the add button to
 ### But what is a rule?
 OmniCC determines which group a cooldown belongs to by checking the name of the cooldown against the list of rules associated with each group. Group rules are nothing more than either partial (ex, ActionButton), or full names (ex ActionButton1Cooldown) of cooldowns. The more general the rule, the more items are captured by the rule. For example, ActionButton will match both PetActionButton1, ActionButton1, and MultiActionButton6, while something like PetActionButton will only match pet actions.
 
-### So, how do I figure out the names of things?
+### And how do I figure out the names of things?
 The easiest way is via the _/framestack_ command. Type it, hover over a button, and pick out the name that looks closest to what you're expecting. Typing _/framestack_ again will turn it off.
 
 > ![Framestack](http://tullamods.googlecode.com/svn/images/omnicc/framestack.png) (Framestack showing the name of a player frame buff)
 
-### What's that table: stuff in the framestack screenshot?
+### What is that _table: stuff_ in the framestack screenshot?
 That's a nameless frame. Not all frames have names, and OmniCC's group filtering works only on frames with names. Nameless frames will pull in their cooldown settings from the Default group.
 
 ### This sounds too complicated for me
