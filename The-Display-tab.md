@@ -33,6 +33,9 @@ This controls at what duration a cooldown will begin to show text in a minutes:s
 > ![MM:SS](http://tullamods.googlecode.com/svn/images/omnicc/mmss_display.jpg) (Cooldown text in MM:SS format)
 
 ### Minimum duration to display tenths of seconds
-This controls at what duration a cooldown will begin to include tenths of seconds, if ever
+This controls at what duration a cooldown will begin to include tenths of seconds, if ever.
 
 > ![Tenths Display](http://tullamods.googlecode.com/svn/images/omnicc/tenths_display.jpg) (Cooldown text showing tenths of seconds)
+
+### Minimum duration to display text
+This controls how long a cooldown must be in order to display text. For instance, it can be used for filtering out the **global cooldown** (about 1.5 sec), which most abilities share.
