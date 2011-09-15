@@ -18,7 +18,7 @@ OmniCC works on anything that's visible and has a cooldown model.
 By default, OmniCC automatically adjusts its text size based on the size of the object it is displaying text for.
 
 ### What if I want to change OmniCC appearance or behavior?
-You should learn about OmniCC's [configuration  menu]().
+You should learn about OmniCC **[configuration  menu]()**.
 
 ### And if I don't want OmniCC to show everywhere?
-On that case, then you should read [this guide](https://github.com/tullamods/OmniCC/wiki/Stop-OmniCC-from-Showing-Everywhere).
+On that case, then you should read **[this guide](https://github.com/tullamods/OmniCC/wiki/Stop-OmniCC-from-Showing-Everywhere)**.
