@@ -3,7 +3,7 @@
 The display tab controls text formatting and filtering. It includes the following options:
 
 ### Enable Cooldown Text
-When checked, OmniCC will display cooldown text on the selected group. When unchecked, it won't.
+As discussed in [this guide](https://github.com/tullamods/OmniCC/wiki/Stop-OmniCC-from-Showing-Everywhere), if unchecked will disable OmniCC for the selected group.
 
 ### Automatically scale text to fit within frames
 When checked, OmniCC will automatically adjust the size of cooldown text in order to better fit within a frame.
