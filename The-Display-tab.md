@@ -13,4 +13,6 @@ The display tab controls text formatting and filtering. It includes the followin
 
 * **Finish effect** - This controls which effect to display when a cooldown finishes, if any. Several finish effects come already included with OmniCC.
 
-> ![Pulse and Shine](http://tullamods.googlecode.com/svn/images/omnicc/pulse.jpg) (The pulse and shine effects)
+> ![Pulse](http://tullamods.googlecode.com/svn/images/omnicc/pulse.jpg) (The pulse effect)
+
+> ![Shine](http://tullamods.googlecode.com/svn/images/omnicc/shine.jpg) (The shine effect)
