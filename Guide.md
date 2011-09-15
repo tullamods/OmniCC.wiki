@@ -22,4 +22,4 @@ OmniCC can display text on everything, but I also provide several methods or pre
 
 ## Wait, there's a configuration interface?
 Yes, its available in the interface addons menu. You can also type /omnicc to bring it up.
-![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/omnicc_gui.png)
+>![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/omnicc_gui.png) (The OmniCC configuration interface)
