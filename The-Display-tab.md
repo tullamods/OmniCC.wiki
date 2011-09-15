@@ -39,3 +39,6 @@ This controls at what duration a cooldown will begin to include tenths of second
 
 ### Minimum duration to display text
 This controls how long a cooldown must be in order to display text. For instance, it can be used for filtering out the **global cooldown** (about 1.5 seconds), which most abilities share.
+
+### Minimum size to display text
+As discussed earlier, this controls how big a cooldown must be to filter out text. It can be used to filter out text on small items, mainly.
