@@ -18,8 +18,8 @@ OmniCC works on anything that's visible and has a cooldown model.
 By default, OmniCC automatically adjusts its text size based on the size of the object it is displaying text for.
 
 ## But I don't want OmniCC to show up on everything.
-OmniCC can display text on everything, but I also provide several methods or preventing OmniCC from showing text on stuff. Two can be altered by the built in configuration interface, and one is something that addon authors can do.
+OmniCC can display text on everything, but I also provide several methods or preventing OmniCC from showing text on stuff. Two can be altered by the built in configuration menu, and one is something that addon authors can do.
 
-## Wait, there's a configuration interface?
-Yes, its available in the interface addons menu. You can also type /omnicc to bring it up.
+## Wait, there's a configuration menu?
+Yes, its available at _Game Menu > Interface > Addons > OmniCC_. You can also type /omnicc to bring it up.
 >![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/omnicc_gui.png) (The OmniCC configuration interface)
