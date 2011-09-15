@@ -11,7 +11,7 @@ The display tab controls text formatting and filtering. It includes the followin
 
 > ![Show Models](http://tullamods.googlecode.com/svn/images/omnicc/cooldowntext_nomodel.png) (Cooldown models on and off)
 
-* **Finish effect** - This controls which effect to display when a cooldown finishes, if any. Several finish effects come already included with OmniCC.
+* **Finish effect** - This controls which effect to display when a cooldown finishes, if any. Several finish effects come already included with OmniCC. Here's some examples:
 
 > ![Pulse](http://tullamods.googlecode.com/svn/images/omnicc/pulse.jpg) (The pulse effect)
 
