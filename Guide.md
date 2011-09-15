@@ -15,8 +15,6 @@ Basically, OmniCC turns your standard analogue cooldown timer into a digital one
 ## Is there any limit to what OmniCC will display text on?
 OmniCC works on anything that's visible and has a cooldown model.
 
-> ![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/cooldown_model.png)
-
-> (A cooldown model)
+> ![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/cooldown_model.png) (A cooldown model)
 
 By default, OmniCC automatically adjusts its text size based on the size of the object it is displaying text for.
