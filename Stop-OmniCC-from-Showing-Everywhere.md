@@ -21,4 +21,4 @@ The minimum size slider values translate to how big something is, relative to th
 That option completely turns on or off cooldown text.
 
 ### That doesn't sound very useful. Why would you want to install OmniCC, but then turn it off?
-Well, its best used with the [group feature](https://github.com/tullamods/OmniCC/wiki/What-are-Groups%3F) of OmniCC.
+Well, its best used with the [group feature](https://github.com/tullamods/OmniCC/wiki/What-are-Groups%3F) of OmniCC. 
