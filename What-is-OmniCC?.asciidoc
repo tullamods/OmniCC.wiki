@@ -3,7 +3,7 @@ OmniCC is an addon that adds text to items/spells/abilities that are on cooldown
 
 > ![OmniCC on Dominos](http://tullamods.googlecode.com/svn/images/omnicc/omnicc.png)
 
-Basically, OmniCC turns your standard analogue cooldown timer into a digital one.
+Basically, OmniCC turns all standard analogue cooldown timers into digital ones.
 
 ### So, OmniCC displays buff durations on my action buttons?
 **No**. OmniCC only adds text information to cooldown models. If you want that kind of information, then I suggest installing [Inline Aura](http://wow.curse.com/downloads/wow-addons/details/inline-aura.aspx). It works great with OmniCC.
