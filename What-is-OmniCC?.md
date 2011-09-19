@@ -1,5 +1,5 @@
 ### Some kind of orange juice?
-OmniCC is a cooldown count addon. That is, OmniCC is an addon that adds text to items/spells/abilities that are on cooldown to indicate when they'll be ready for use, like this:
+OmniCC is an addon that adds text to items/spells/abilities that are on cooldown to indicate when they'll be ready for use, like this:
 
 > ![OmniCC on Dominos](http://tullamods.googlecode.com/svn/images/omnicc/omnicc.png)
 
