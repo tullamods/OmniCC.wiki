@@ -1,4 +1,4 @@
-![Display Tab](http://tullamods.googlecode.com/svn/images/omnicc/display_panel.png)
+![Display Tab](https://github.com/tullamods/OmniCC/wiki/Images/display_panel.png)
 
 The display tab controls text formatting and filtering. It includes the following options:
 
@@ -8,19 +8,19 @@ As discussed in [this guide](https://github.com/tullamods/OmniCC/wiki/Stop-OmniC
 ### Automatically scale text to fit within frames
 When checked, OmniCC will automatically adjust the size of cooldown text in order to better fit within a frame.
 
-> ![Auto Scaling](http://tullamods.googlecode.com/svn/images/omnicc/auto_scaling.png)
+> ![Auto Scaling](https://github.com/tullamods/OmniCC/wiki/Images/auto_scaling.png)
 
 ### Show cooldown models
 This toggles showing cooldown models
 
-> ![Show Models](http://tullamods.googlecode.com/svn/images/omnicc/cooldowntext_nomodel.png) (Cooldown models on and off)
+> ![Show Models](https://github.com/tullamods/OmniCC/wiki/Images/cooldowntext_nomodel.png) (Cooldown models on and off)
 
 ### Finish effect
 This controls which effect to display when a cooldown finishes, if any. Several finish effects come already included with OmniCC. Here's some examples:
 
-> ![Pulse](http://tullamods.googlecode.com/svn/images/omnicc/pulse.jpg) (The pulse effect)
+> ![Pulse](https://github.com/tullamods/OmniCC/wiki/Images/pulse.jpg) (The pulse effect)
 
-> ![Shine](http://tullamods.googlecode.com/svn/images/omnicc/shine.jpg) (The shine effect)
+> ![Shine](https://github.com/tullamods/OmniCC/wiki/Images/shine.jpg) (The shine effect)
 
 Theoretically, more effects can be written as plugins for OmniCC. Whether anyone will do that or not remains to be seen.
 
@@ -30,12 +30,12 @@ This controls how long a cooldown must be (in seconds) in order for a finish eff
 ### Minimum duration to display text as MM:SS
 This controls at what duration a cooldown will begin to show text in a minutes:seconds format, if ever.
 
-> ![MM:SS](http://tullamods.googlecode.com/svn/images/omnicc/mmss_display.jpg) (Cooldown text in MM:SS format)
+> ![MM:SS](https://github.com/tullamods/OmniCC/wiki/Images/mmss_display.jpg) (Cooldown text in MM:SS format)
 
 ### Minimum duration to display tenths of seconds
 This controls at what duration a cooldown will begin to include tenths of seconds, if ever.
 
-> ![Tenths Display](http://tullamods.googlecode.com/svn/images/omnicc/tenths_display.jpg) (Cooldown text showing tenths of seconds)
+> ![Tenths Display](https://github.com/tullamods/OmniCC/wiki/Images/tenths_display.jpg) (Cooldown text showing tenths of seconds)
 
 ### Minimum duration to display text
 This controls how long a cooldown must be in order to display text. For instance, it can be used for filtering out the **global cooldown** (about 1.5 seconds), which most abilities share.

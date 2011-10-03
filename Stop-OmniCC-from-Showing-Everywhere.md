@@ -3,7 +3,7 @@ We provide several methods or preventing OmniCC from showing text everywhere. Tw
 ### Wait, there's a configuration menu?
 Yes, its available at _Game Menu > Interface > Addons > OmniCC_. You can also type _/omnicc_ in the chat to bring it up. For more information, we have [a page](https://github.com/tullamods/OmniCC/wiki/The-Configuration-Menu) solely dedicated to it.
 
-> ![Image missing](http://tullamods.googlecode.com/svn/images/omnicc/omnicc_gui.png) (The OmniCC configuration menu)
+> ![Image missing](https://github.com/tullamods/OmniCC/wiki/Images/omnicc_gui.png) (The OmniCC configuration menu)
 
 ### So, can I control what stuff OmniCC shows up on using this?
 Yes, via the **Minimum size to display text** slider, or the **Enable cooldown text** checkbox.
