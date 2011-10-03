@@ -1,7 +1,7 @@
 ### Some kind of orange juice?
 OmniCC is an addon that adds text to items/spells/abilities that are on cooldown to indicate when they'll be ready for use, like this:
 
-> ![OmniCC on Dominos](http://tullamods.googlecode.com/svn/images/omnicc/omnicc.png)
+> ![OmniCC on Dominos](https://github.com/tullamods/OmniCC/wiki/Images/omnicc.png)
 
 Basically, OmniCC turns all standard analogue cooldown timers into digital ones.
 
