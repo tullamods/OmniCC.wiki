@@ -5,4 +5,4 @@
 1. [[What are Groups?]]
 
 ### For Developers
-1. [[How to add OmniCC integration into my addon?]]
+1. [[How to add OmniCC support to my addons?]]
