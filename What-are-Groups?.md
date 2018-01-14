@@ -23,7 +23,7 @@ To do that, you need to use the rules editor. To use the rules editor, open up t
 ### The rules tab is greyed out and I cannot click on it
 That means you're trying to adjust settings for the Default group. The default group has no rules: Its members are any cooldowns that do not belong to any group.
 
-### Oh, OK, I've selected another group
+### OK, I've selected another group
 Next, you simply want to type in the name of a rule, and press the add button to add it to the group's list of rules.
 
 ### But what is a rule?
