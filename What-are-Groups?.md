@@ -2,7 +2,7 @@ This is an advanced feature of OmniCC. A group is a set of configuration setting
 
 For instance, you could create a group called "Blacklist", disable the **Enable cooldown text** setting for that group, and then assign any cooldown you don't want to display cooldown text for.
 
-### That's so...magenta! So how do I create a new group?
+How do I create a new group?
 First, open up the OmniCC configuration menu (you still remember how to do this, right?). Next, click on the groups dropdown in the top right corner, and select **Add Group...**
 
 > ![Add Group](https://github.com/tullamods/OmniCC/wiki/Images/add_group.png)
